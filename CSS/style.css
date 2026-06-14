@@ -1,0 +1,9 @@
+ h1{
+        background : red;
+        color : yellow;
+      }
+
+div,p{
+            color : white;
+            background : orange;
+        }

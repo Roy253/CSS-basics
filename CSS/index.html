@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selector</title>
+    <style>
+       
+
+       div.red
+        {
+            background : red;
+        }
+
+        /* id selector */
+        #green
+        {
+            background : green;
+        }
+
+        /*child selector */
+        div > p {
+            color : blue;
+            background : yellow;
+        }
+        
+
+        /*decendent selector*/
+        div p {
+            color : pink;
+        }
+
+        /*universAL selector*/
+        *{
+            margin : 0;
+            padding : 0;
+        }
+
+        /*psudo selector*/
+        a:visited{
+            color: yellow;
+        }
+
+        a.link{
+            color : orange; 
+        }
+
+        a:active{
+            background-color : red;
+        }
+
+        a.hover{
+            color: red;
+        }
+        p:first-child{
+            background-color : aqua;
+        }
+    </style>
+</head>
+<body>
+    <div class = "one"> 
+        <p> I am First </p>
+        <p> I am Second  </p>
+    </div>
+    <div class = "red"> hello i m kLLOL 
+        <p>i m good </p>
+    </div>    
+    <div id = "green"> hello </div>
+    <a href = "https://www.google.com/"> go to google</a>
+    <a href = "https://www.facebook.com/"> go to facebook</a>
+</body>
+</html>
